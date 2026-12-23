@@ -1,0 +1,21 @@
+{
+  "id": "stillplayable",
+  "title": "Still Playable?",
+  "description": "Check which game features changed when online services retired, by title and platform, using publisher notices.",
+  "category": "fun",
+  "tags": [
+    "game servers",
+    "offline games",
+    "console",
+    "online services"
+  ],
+  "icon": "gamepad",
+  "url": "/stillplayable/",
+  "source": "https://github.com/jsdyer/stillplayable",
+  "hosting": "project",
+  "access": "browser",
+  "data_info": {
+    "mode": "reference",
+    "detail": "Selected service changes by platform, feature and date from official game publisher notices."
+  }
+}
