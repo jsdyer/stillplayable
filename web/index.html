@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Check game features after an online shutdown · CoolCode</title>
+<meta name="description" content="{{DESCRIPTION}}">
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.mjs"></script>
+{{VISIT_COUNTER}}
+</head>
+<body data-tool-id="{{TOOL_ID}}">
+<header><a href="https://coolcode.ca/">← CoolCode</a><b>{{TITLE}}</b><a href="{{SOURCE_URL}}">Source ↗</a></header>
+<main>
+<div class="hero">
+<div><div class="kicker">Publisher notices / 2021–2026</div>
+<h1>Can I still<br><em>play it?</em></h1>
+<p class="intro">Look up your edition. See which modes survived a server closure, what owners kept after a store delisting and where the answer depends on your copy.</p>
+{{COMMITMENTS}}</div>
+<div class="visual"><svg viewBox="0 0 440 238" aria-label="Controller showing three outcomes of game service changes" role="img">
+<g stroke="#232339" stroke-width="5" stroke-linejoin="round">
+<path fill="#c3b4fa" d="M99 62Q110 29 153 41L183 50H259L295 39Q336 31 348 69L388 180Q399 224 362 224Q348 225 324 197L292 160H153L117 201Q94 230 71 220Q46 209 57 176Z"/>
+<path fill="#faf7e9" d="M96 54Q110 22 149 31L184 40H257L298 29Q335 22 347 58L386 169Q398 204 368 211Q349 214 327 189L292 148H149L112 190Q89 218 70 210Q45 199 56 166Z"/>
+<path fill="#25243d" d="M115 62h20v22h21v20h-21v21h-20v-21H94V84h21Z"/>
+<circle cx="304" cy="66" r="12" fill="#fc7c6c"/><circle cx="331" cy="94" r="12" fill="#d5ee57"/><circle cx="304" cy="119" r="12" fill="#a396fd"/><circle cx="277" cy="94" r="12" fill="#ffbf57"/>
+<rect x="173" y="65" width="83" height="45" rx="6" fill="#29283d"/></g>
+<text x="215" y="94" font-size="17" text-anchor="middle" font-family="monospace" font-weight="bold" fill="#d5ee57">1P ?</text>
+<g stroke="#232339" stroke-width="5"><path d="M214 39V22Q214 6 234 7H260" fill="none"/><path d="M17 73l36 12M39 31l23 24M396 43l24-24M395 84l35-12"/></g></svg></div>
+</div>
+<section aria-label="Explorer" id="explore">
+<div class="filters">
+<label>Game or feature<input type="search" id="q" autocomplete="off" placeholder="e.g. GTA Online or LAN"></label>
+<label>Edition<select id="filter"></select></label>
+<label>Effect<select id="more"></select></label>
+<button id="reset">Reset</button>
+</div>
+<div class="picks"><b>Try</b><button data-id="forza-horizon-4-xbox-pc">Forza Horizon 4</button><button data-id="anthem-all-versions">Anthem</button><button data-id="halo-wars-xbox-360">Halo Wars</button><button data-id="littlebigplanet-3-ps4">LittleBigPlanet 3</button><button id="random">Surprise me</button></div>
+<div class="desk">
+<div class="catalog"><div class="status"><span id="status" role="status">Loading records…</span><button id="export">CSV ↓</button></div>
+<div id="items" aria-label="Matches" role="region"></div></div>
+<article tabindex="-1" id="detail" aria-label="Selected record"></article>
+</div>
+</section>
+<noscript>Enable JavaScript to filter the records or use the source links.</noscript>
+<section class="sources"><h2>Reading the records</h2><p>This is a selection of 28 title or platform records. Choose the software edition you are running. Backwards compatibility can still use the original services. The date marks the change described in the notice. A month alone means the source provides no exact day for the event.</p>
+<p>Each answer follows the linked publisher statement. Delisting concerns new purchases. Partial service means some network features remained. An offline label identifies a retained mode, with no guarantee about installation, patches or future access. A missing title has no verdict here. This page does not poll servers.</p><p>Reviewed December 22, 2026. Searches and filters run in your browser. Only the selected record’s public identifier is added to the page link. External links open the named providers.</p></section>
+</main>
+<footer><a href="{{SOURCE_URL}}">Code and data ↗</a> {{ISSUE_LINK}}</footer>
+</body>
+</html>

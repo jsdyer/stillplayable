@@ -2,14 +2,14 @@
   "id": "stillplayable",
   "title": "Still Playable?",
   "description": "Check which game features changed when online services retired, by title and platform, using publisher notices.",
-  "category": "fun",
+  "category": "media",
   "tags": [
     "game servers",
     "offline games",
     "console",
     "online services"
   ],
-  "icon": "gamepad",
+  "icon": "gamepad-2",
   "url": "/stillplayable/",
   "source": "https://github.com/jsdyer/stillplayable",
   "hosting": "project",
