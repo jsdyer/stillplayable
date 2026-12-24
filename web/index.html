@@ -15,7 +15,7 @@
 <header><a href="https://coolcode.ca/">← CoolCode</a><b>{{TITLE}}</b><a href="{{SOURCE_URL}}">Source ↗</a></header>
 <main>
 <div class="hero">
-<div><div class="kicker">Publisher notices / 2021–2026</div>
+<div><div class="kicker">Publisher notices · Online &amp; offline play</div>
 <h1>Can I still<br><em>play it?</em></h1>
 <p class="intro">Look up your edition. See which modes survived a server closure, what owners kept after a store delisting and where the answer depends on your copy.</p>
 {{COMMITMENTS}}</div>
@@ -36,7 +36,17 @@
 <label>Effect<select id="more"></select></label>
 <button id="reset">Reset</button>
 </div>
-<div class="picks"><b>Try</b><button data-id="forza-horizon-4-xbox-pc">Forza Horizon 4</button><button data-id="anthem-all-versions">Anthem</button><button data-id="halo-wars-xbox-360">Halo Wars</button><button data-id="littlebigplanet-3-ps4">LittleBigPlanet 3</button><button data-pair="unreal-tournament-2004,unreal-tournament-alpha">UT 2004 vs Alpha</button><button id="random">Surprise me</button></div>
+<div class="picks"><b>Try</b><button data-id="forza-horizon-4-xbox-pc">Forza Horizon 4</button><button data-id="anthem-all-versions">Anthem</button><button data-id="halo-wars-xbox-360">Halo Wars</button><button data-id="littlebigplanet-3-ps4">LittleBigPlanet 3</button><button data-pair="unreal-tournament-2004,unreal-tournament-alpha">UT 2004 vs Alpha</button><button data-id="sony-ps3-mag">MAG</button><button id="random">Surprise me</button></div>
+<details id="shelf">
+<summary>Check several games at once</summary>
+<div class="shelf-body">
+<div><label for="bulk">One game title per line</label>
+<textarea id="bulk" rows="5" maxlength="6000" autocomplete="off" spellcheck="false" placeholder="MAG&#10;LittleBigPlanet 3&#10;Halo 3"></textarea>
+<div class="picks"><button id="lookup">Check list</button><button id="example">Try a list</button><button id="clear">Clear</button></div>
+<small>Checked here in your browser. Titles stay out of the shared link. This search uses the entire collection.</small></div>
+<div><p id="summary" role="status">Exact titles come first. Check the edition before relying on a match.</p><div id="batch"></div></div>
+</div>
+</details>
 <div class="desk">
 <div class="catalog"><div class="status"><span id="status" role="status">Loading records…</span><button id="export">CSV ↓</button></div>
 <div id="items" aria-label="Matches" role="region"></div></div>
@@ -44,8 +54,8 @@
 </div>
 </section>
 <noscript>Enable JavaScript to filter the records or use the source links.</noscript>
-<section class="sources"><h2>Reading the records</h2><p>This selection covers 52 games, releases, companion apps and platform notices. “Named release” applies to the title as listed in the source, which does not separate hardware versions. Choose the software edition you are running. Backwards compatibility can still use the original services. The date marks the change described in the notice. A month alone means the source provides no exact day for the event.</p>
-<p>Each answer follows the linked publisher statement. Delisting concerns new purchases. Partial service means some network features remained. An offline label identifies a retained mode, with no guarantee about installation, patches or future access. A missing title has no verdict here. This page does not poll servers.</p><p>Reviewed December 23, 2026. Searches and filters run in your browser. Only the selected record’s public identifier is added to the page link. External links open the named providers.</p></section>
+<section class="sources"><h2>Reading the records</h2><p><span id="coverage">This collection includes dated notices and an undated PlayStation index.</span> The index is labelled “list” in the edition menu. Sony groups some games under unexpected headings, so the label reports where Sony placed the title. It does not verify hardware compatibility. The five exceptions Sony identifies have no offline mode. Other titles with only an index entry show “Server retired” until individual modes can be checked. <a href="https://www.playstation.com/en-us/legal/gameservers/" rel="noreferrer">Read Sony’s list</a>. “Named release” applies to the title as listed in the source, which does not separate hardware versions. Choose the software edition you are running. Backwards compatibility can still use the original services. The date marks the change described in the notice. A month alone means the source provides no exact day for the event.</p>
+<p>Each answer follows the linked publisher statement. Delisting concerns new purchases. Partial service means some network features remained. An offline label identifies a retained mode, with no guarantee about installation, patches or future access. A missing title has no verdict here. This page does not poll servers.</p><p>Reviewed December 23, 2026. Searches and filters run in your browser. Shared links contain only the public identifiers of the selected records. External links open the named providers.</p></section>
 <div class="other-tools"><strong>Keep exploring</strong><a href="https://coolcode.ca/internetgraveyard/">Find a retired service ↗</a><a href="https://coolcode.ca/consolechronicle/">Identify an older console ↗</a></div>
 </main>
 <footer><a href="{{SOURCE_URL}}">Code and data ↗</a> {{ISSUE_LINK}}</footer>

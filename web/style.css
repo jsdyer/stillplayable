@@ -70,3 +70,17 @@ header{border-bottom:3px solid var(--ink)}.visual{background:radial-gradient(#c8
 button[data-pair]{background:var(--soft);border-color:var(--link)}
 @media(max-width:520px){#compare{padding:8px}.pair{gap:5px}.pair>div{padding:8px}.pair strong{font-size:.92rem}}
 @media(max-width:359px){.pair{grid-template-columns:1fr}}
+
+#shelf{padding:13px 16px;border:2px solid var(--ink);border-radius:var(--r);background:#efebff}
+#shelf summary{font-weight:800}
+#shelf[open] summary{padding-bottom:16px}
+.shelf-body{display:grid;grid-template-columns:1fr 1.5fr;gap:18px}
+.shelf-body>div{min-width:0}
+#bulk{display:block;width:100%;resize:vertical;font:inherit;background:#fff;color:var(--ink);border:1px solid var(--ink);border-radius:6px;padding:10px;margin-top:5px}
+#lookup{background:#d9ed62;border-color:var(--ink)}
+#batch{max-height:26rem;overflow:auto}
+#summary{font-size:.94rem;font-weight:600}
+.shelf-row{display:grid;gap:5px;margin:9px 2px;border-top:1px solid #beb8dd;padding:8px 0;overflow-wrap:anywhere}
+.shelf-link{font-size:.9rem;text-align:left;color:#39267d;overflow-wrap:anywhere;padding:8px;margin:3px;white-space:normal}
+#batch button{margin:3px}
+@media(max-width:660px){.shelf-body{grid-template-columns:1fr}}

@@ -9,11 +9,23 @@ Compare Forza Horizon 4 and Anthem. The former’s delisting notice preserved pl
 Try UT 2004 vs Alpha to see why an edition matters. Epic allowed offline play for one edition and retired the other entirely. Copy the comparison link to reopen both records.
 <!-- /coolcode:guide -->
 
+## Check a shelf
+
+Expand **Check several games at once**, paste one game title per line and choose **Check list**. This local search ignores the single-game filters. It collapses repeated titles and prefers exact matches. If no exact title exists, it looks for whole words together in a title. Choose an edition to read its evidence. Unmatched names carry no availability verdict. Your list stays in this tab, outside shared URLs and CSV downloads.
+
+## Undated PlayStation archive
+
+The [US PlayStation list](https://www.playstation.com/en-us/legal/gameservers/) contains 152 game and companion entries under six headings in this edition. The individual PS4 notice already covers LittleBigPlanet 3, so 151 additional listings join the 52 dated records. Two website links fall outside the game list. The five named exceptions, including [MAG](https://coolcode.ca/stillplayable/#record=sony-ps3-mag), have no offline mode according to Sony. For other titles the listing alone establishes a service retirement. It does not establish precisely which local modes survived.
+
+The archive sometimes mixes platforms. The field `section` preserves the published heading. Labels ending in “list” describe that heading only. A null date in JSON and a blank CSV date both indicate missing shutdown dates. The review date never substitutes for them.
+
+Save the public page as `sony.html` outside the project. Run `python3 scripts/sony_index.py /path/to/sony.html` for a comparison. Check scope, exceptions, changed headings and overlaps with dated notices before using `--write` to rebuild the archive. Review the diff, evidence counts, tests and guide. A new undated entry must have a separate stable identifier and title.
+
 ## Data and methods
 
 Selected service changes by platform, feature and date from official game publisher notices. This is a fixed edition. Source pages can change independently.
 
-[games.json](web/data/games.json) has one record per notice scope and edition, including two system-wide Nintendo entries and the individual titles in the Epic Games retirement notice. Each row identifies publisher, URL, effective date or month, retained functionality, lost feature and limitations. Read the linked notice before buying a used copy. The classifications summarize the change on the date stated. No live service availability is inferred. Add a verified edition with a unique stable id and use the finest date precision the publisher supports. The filters derive their options from the data.
+[games.json](web/data/games.json) has one record per notice scope and edition, including two system-wide Nintendo entries and the individual titles in the Epic Games retirement notice. Each dated row identifies publisher, URL, effective date or month, retained functionality, lost feature and limitations. Read the linked notice before buying a used copy. The classifications summarize the change on the date stated. No live service availability is inferred. Add a verified edition with a unique stable id and use the finest date precision the publisher supports. The filters derive their options from the data.
 
 ## Using a shared link
 

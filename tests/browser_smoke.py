@@ -52,6 +52,26 @@ with sync_playwright() as pl:
         assert page.locator('.pair > div').count()==2
         page.select_option('#compare select','')
         assert 'vs=' not in page.url
+        page.click('#shelf summary')
+        page.click('#example')
+        assert '4 of 4' in page.inner_text('#summary')
+        page.fill('#bulk','MAG\nLittleBigPlanet 3\nprivate example\nMAG')
+        page.click('#lookup')
+        assert '2 of 3' in page.inner_text('#summary')
+        assert 'Availability unknown' in page.inner_text('#batch')
+        assert 'private' not in page.url
+        assert page.locator('#batch button').count()==3
+        page.locator('#batch button').first.click()
+        assert 'No offline mode' in page.inner_text('#detail')
+        assert 'undated index' in page.inner_text('#detail').lower()
+        assert 'null' not in page.inner_text('#detail')
+        fits()
+        page.click('#clear')
+        assert not page.input_value('#bulk')
+        page.fill('#q','LittleBigPlanet 3')
+        page.locator('#detail .shelf-link').first.click()
+        assert '2024' in page.inner_text('#detail')
+        fits()
         assert not errors,errors
         page.close()
     browser.close()
