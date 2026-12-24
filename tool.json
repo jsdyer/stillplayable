@@ -1,13 +1,19 @@
 {
   "id": "stillplayable",
   "title": "Still Playable?",
-  "description": "Check which game features changed when online services retired, by title and platform, using publisher notices.",
+  "description": "Compare 52 game and platform records to see what owners can still play after a shutdown or a store delisting.",
   "category": "media",
   "tags": [
     "game servers",
     "offline games",
     "console",
-    "online services"
+    "online services",
+    "Rock Band",
+    "Halo",
+    "Forza",
+    "offline",
+    "shutdown",
+    "Unreal Tournament"
   ],
   "icon": "gamepad-2",
   "url": "/stillplayable/",

@@ -1,5 +1,17 @@
 [
   {
+    "id": "1000-tiny-claws",
+    "name": "1000 Tiny Claws",
+    "platform": "Named release",
+    "date": "2023-01-24",
+    "status": "Offline play",
+    "kept": "Single-player or local multiplayer where supported by the release.",
+    "lost": "Publisher-operated online services for this release.",
+    "limit": "The notice groups the named releases. Check the modes included in the edition you own.",
+    "publisher": "Epic Games",
+    "url": "https://www.epicgames.com/site/news/epic-is-turning-off-online-services-and-servers-for-some-older-games"
+  },
+  {
     "id": "anthem-all-versions",
     "name": "Anthem",
     "platform": "All versions",
@@ -34,6 +46,54 @@
     "limit": "This notice covers specific DLC. Ubisoft describes different treatment for console copies.",
     "publisher": "Ubisoft",
     "url": "https://news.ubisoft.com/en-us/article/hSeUzlOfqN8ZLYSIw6u34/decommissioning-some-online-services-an-update"
+  },
+  {
+    "id": "battle-breakers",
+    "name": "Battle Breakers",
+    "platform": "Named release",
+    "date": "2022-12-30",
+    "status": "Unplayable",
+    "kept": "No continuing access under this notice.",
+    "lost": "The publisher retired this product entirely.",
+    "limit": "The outcome applies to the named release. Other games in the same family can differ.",
+    "publisher": "Epic Games",
+    "url": "https://www.epicgames.com/site/news/epic-is-turning-off-online-services-and-servers-for-some-older-games"
+  },
+  {
+    "id": "dance-central",
+    "name": "Dance Central",
+    "platform": "Named release",
+    "date": "2023-01-24",
+    "status": "Offline play",
+    "kept": "Single-player or local multiplayer where supported by the release.",
+    "lost": "Publisher-operated online services for this release.",
+    "limit": "The publisher excluded Dance Central VR multiplayer from this particular change.",
+    "publisher": "Epic Games",
+    "url": "https://www.epicgames.com/site/news/epic-is-turning-off-online-services-and-servers-for-some-older-games"
+  },
+  {
+    "id": "dance-central-2",
+    "name": "Dance Central 2",
+    "platform": "Named release",
+    "date": "2023-01-24",
+    "status": "Offline play",
+    "kept": "Single-player or local multiplayer where supported by the release.",
+    "lost": "Publisher-operated online services for this release.",
+    "limit": "The publisher excluded Dance Central VR multiplayer from this particular change.",
+    "publisher": "Epic Games",
+    "url": "https://www.epicgames.com/site/news/epic-is-turning-off-online-services-and-servers-for-some-older-games"
+  },
+  {
+    "id": "dance-central-3",
+    "name": "Dance Central 3",
+    "platform": "Named release",
+    "date": "2023-01-24",
+    "status": "Offline play",
+    "kept": "Single-player or local multiplayer where supported by the release.",
+    "lost": "Publisher-operated online services for this release.",
+    "limit": "The publisher excluded Dance Central VR multiplayer from this particular change.",
+    "publisher": "Epic Games",
+    "url": "https://www.epicgames.com/site/news/epic-is-turning-off-online-services-and-servers-for-some-older-games"
   },
   {
     "id": "destruction-allstars-ps5",
@@ -72,6 +132,18 @@
     "url": "https://forza.net/news/forza-horizon-4-delisting"
   },
   {
+    "id": "forza-motorsport-7",
+    "name": "Forza Motorsport 7",
+    "platform": "Xbox / PC",
+    "date": "2021-09-15",
+    "status": "Delisted",
+    "kept": "Owners could download and play their existing game and add-ons.",
+    "lost": "New sales in the Microsoft Store ended and the title left Game Pass.",
+    "limit": "The notice covers existing licences. Later server status is a separate question.",
+    "publisher": "Forza",
+    "url": "https://support.forza.net/hc/en-us/articles/4404442728339-Forza-Motorsport-7-is-leaving-the-Microsoft-Store"
+  },
+  {
     "id": "gran-turismo-sport-ps4",
     "name": "Gran Turismo Sport",
     "platform": "PS4",
@@ -106,6 +178,18 @@
     "limit": "This notice covers the original PS3 and Xbox 360 releases only.",
     "publisher": "Rockstar",
     "url": "https://support.rockstargames.com/articles/7dADpZ41gSg4Ma8LHO6dF3/end-of-online-services-for-playstation-3-and-xbox-360-versions-of-grand-theft-auto-v-max-payne-3-and-l-a-noire-faq"
+  },
+  {
+    "id": "green-day-rock-band",
+    "name": "Green Day: Rock Band",
+    "platform": "Named release",
+    "date": "2023-01-24",
+    "status": "Offline play",
+    "kept": "Single-player or local multiplayer where supported by the release.",
+    "lost": "Publisher-operated online services for this release.",
+    "limit": "Rock Band 4 was specifically exempted from this shutdown. Rock Band Blitz had a different outcome.",
+    "publisher": "Epic Games",
+    "url": "https://www.epicgames.com/site/news/epic-is-turning-off-online-services-and-servers-for-some-older-games"
   },
   {
     "id": "halo-3-xbox-360",
@@ -288,6 +372,18 @@
     "url": "https://www.playstation.com/en-us/legal/gameservers/"
   },
   {
+    "id": "monsters-probably-stole-my-princess",
+    "name": "Monsters (Probably) Stole My Princess",
+    "platform": "Named release",
+    "date": "2023-01-24",
+    "status": "Offline play",
+    "kept": "Single-player or local multiplayer where supported by the release.",
+    "lost": "Publisher-operated online services for this release.",
+    "limit": "The notice groups the named releases. Check the modes included in the edition you own.",
+    "publisher": "Epic Games",
+    "url": "https://www.epicgames.com/site/news/epic-is-turning-off-online-services-and-servers-for-some-older-games"
+  },
+  {
     "id": "nintendo-3ds-online-services-nintendo-3ds",
     "name": "Nintendo 3DS online services",
     "platform": "Nintendo 3DS",
@@ -298,6 +394,78 @@
     "limit": "Platform-wide notice. Individual software and third-party services can differ.",
     "publisher": "Nintendo",
     "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/63227"
+  },
+  {
+    "id": "rock-band",
+    "name": "Rock Band",
+    "platform": "Named release",
+    "date": "2023-01-24",
+    "status": "Offline play",
+    "kept": "Single-player or local multiplayer where supported by the release.",
+    "lost": "Publisher-operated online services for this release.",
+    "limit": "Rock Band 4 was specifically exempted from this shutdown. Rock Band Blitz had a different outcome.",
+    "publisher": "Epic Games",
+    "url": "https://www.epicgames.com/site/news/epic-is-turning-off-online-services-and-servers-for-some-older-games"
+  },
+  {
+    "id": "rock-band-2",
+    "name": "Rock Band 2",
+    "platform": "Named release",
+    "date": "2023-01-24",
+    "status": "Offline play",
+    "kept": "Single-player or local multiplayer where supported by the release.",
+    "lost": "Publisher-operated online services for this release.",
+    "limit": "Rock Band 4 was specifically exempted from this shutdown. Rock Band Blitz had a different outcome.",
+    "publisher": "Epic Games",
+    "url": "https://www.epicgames.com/site/news/epic-is-turning-off-online-services-and-servers-for-some-older-games"
+  },
+  {
+    "id": "rock-band-3",
+    "name": "Rock Band 3",
+    "platform": "Named release",
+    "date": "2023-01-24",
+    "status": "Offline play",
+    "kept": "Single-player or local multiplayer where supported by the release.",
+    "lost": "Publisher-operated online services for this release.",
+    "limit": "Rock Band 4 was specifically exempted from this shutdown. Rock Band Blitz had a different outcome.",
+    "publisher": "Epic Games",
+    "url": "https://www.epicgames.com/site/news/epic-is-turning-off-online-services-and-servers-for-some-older-games"
+  },
+  {
+    "id": "rock-band-blitz",
+    "name": "Rock Band Blitz",
+    "platform": "Named release",
+    "date": "2023-01-24",
+    "status": "Unplayable",
+    "kept": "No continuing access under this notice.",
+    "lost": "The publisher retired this product entirely.",
+    "limit": "The outcome applies to the named release. Other games in the same family can differ.",
+    "publisher": "Epic Games",
+    "url": "https://www.epicgames.com/site/news/epic-is-turning-off-online-services-and-servers-for-some-older-games"
+  },
+  {
+    "id": "rock-band-companion-app",
+    "name": "Rock Band Companion app",
+    "platform": "Named release",
+    "date": "2023-01-24",
+    "status": "Unplayable",
+    "kept": "No continuing access under this notice.",
+    "lost": "The publisher retired this product entirely.",
+    "limit": "The outcome applies to the named release. Other games in the same family can differ.",
+    "publisher": "Epic Games",
+    "url": "https://www.epicgames.com/site/news/epic-is-turning-off-online-services-and-servers-for-some-older-games"
+  },
+  {
+    "id": "singspace",
+    "name": "SingSpace",
+    "platform": "Named release",
+    "date": "2023-01-24",
+    "status": "Unplayable",
+    "kept": "No continuing access under this notice.",
+    "lost": "The publisher retired this product entirely.",
+    "limit": "The outcome applies to the named release. Other games in the same family can differ.",
+    "publisher": "Epic Games",
+    "url": "https://www.epicgames.com/site/news/epic-is-turning-off-online-services-and-servers-for-some-older-games"
   },
   {
     "id": "splinter-cell-blacklist-pc",
@@ -312,6 +480,18 @@
     "url": "https://news.ubisoft.com/en-us/article/hSeUzlOfqN8ZLYSIw6u34/decommissioning-some-online-services-an-update"
   },
   {
+    "id": "supersonic-acrobatic-rocket-powered-battle-cars",
+    "name": "Supersonic Acrobatic Rocket-Powered Battle-Cars",
+    "platform": "Named release",
+    "date": "2023-01-24",
+    "status": "Offline play",
+    "kept": "Single-player or local multiplayer where supported by the release.",
+    "lost": "Publisher-operated online services for this release.",
+    "limit": "The notice groups the named releases. Check the modes included in the edition you own.",
+    "publisher": "Epic Games",
+    "url": "https://www.epicgames.com/site/news/epic-is-turning-off-online-services-and-servers-for-some-older-games"
+  },
+  {
     "id": "tearaway-unfolded-ps4",
     "name": "Tearaway Unfolded",
     "platform": "PS4",
@@ -322,6 +502,114 @@
     "limit": "The notice is about the companion site and makes no general playability guarantee.",
     "publisher": "Sony",
     "url": "https://www.playstation.com/en-us/legal/gameservers/"
+  },
+  {
+    "id": "the-beatles-rock-band",
+    "name": "The Beatles: Rock Band",
+    "platform": "Named release",
+    "date": "2023-01-24",
+    "status": "Offline play",
+    "kept": "Single-player or local multiplayer where supported by the release.",
+    "lost": "Publisher-operated online services for this release.",
+    "limit": "Rock Band 4 was specifically exempted from this shutdown. Rock Band Blitz had a different outcome.",
+    "publisher": "Epic Games",
+    "url": "https://www.epicgames.com/site/news/epic-is-turning-off-online-services-and-servers-for-some-older-games"
+  },
+  {
+    "id": "the-crew-2",
+    "name": "The Crew 2",
+    "platform": "Console / PC",
+    "date": "2025-10-16",
+    "status": "Offline added",
+    "kept": "Hybrid Mode adds offline play alongside online play. An online save can be copied to a local slot.",
+    "lost": "Offline progress stays separate. It cannot move back to the online save.",
+    "limit": "Exporting again replaces the earlier local save. Check the official instructions before changing a save.",
+    "publisher": "Ubisoft",
+    "url": "https://www.ubisoft.com/en-gb/game/the-crew/the-crew-2/news-updates/zs6ZFyLEQvKbFskEJZolR"
+  },
+  {
+    "id": "unreal-gold",
+    "name": "Unreal Gold",
+    "platform": "Named release",
+    "date": "2023-01-24",
+    "status": "Offline play",
+    "kept": "Single-player or local multiplayer where supported by the release.",
+    "lost": "Publisher-operated online services for this release.",
+    "limit": "The notice groups the named releases. Check the modes included in the edition you own.",
+    "publisher": "Epic Games",
+    "url": "https://www.epicgames.com/site/news/epic-is-turning-off-online-services-and-servers-for-some-older-games"
+  },
+  {
+    "id": "unreal-ii-the-awakening",
+    "name": "Unreal II: The Awakening",
+    "platform": "Named release",
+    "date": "2023-01-24",
+    "status": "Offline play",
+    "kept": "Single-player or local multiplayer where supported by the release.",
+    "lost": "Publisher-operated online services for this release.",
+    "limit": "The notice groups the named releases. Check the modes included in the edition you own.",
+    "publisher": "Epic Games",
+    "url": "https://www.epicgames.com/site/news/epic-is-turning-off-online-services-and-servers-for-some-older-games"
+  },
+  {
+    "id": "unreal-tournament-alpha",
+    "name": "Unreal Tournament (Alpha)",
+    "platform": "Named release",
+    "date": "2023-01-24",
+    "status": "Unplayable",
+    "kept": "No continuing access under this notice.",
+    "lost": "The publisher retired this product entirely.",
+    "limit": "The outcome applies to the named release. Other games in the same family can differ.",
+    "publisher": "Epic Games",
+    "url": "https://www.epicgames.com/site/news/epic-is-turning-off-online-services-and-servers-for-some-older-games"
+  },
+  {
+    "id": "unreal-tournament-2003",
+    "name": "Unreal Tournament 2003",
+    "platform": "Named release",
+    "date": "2023-01-24",
+    "status": "Offline play",
+    "kept": "Single-player or local multiplayer where supported by the release.",
+    "lost": "Publisher-operated online services for this release.",
+    "limit": "The alpha edition had a separate shutdown. Community servers are outside this notice.",
+    "publisher": "Epic Games",
+    "url": "https://www.epicgames.com/site/news/epic-is-turning-off-online-services-and-servers-for-some-older-games"
+  },
+  {
+    "id": "unreal-tournament-2004",
+    "name": "Unreal Tournament 2004",
+    "platform": "Named release",
+    "date": "2023-01-24",
+    "status": "Offline play",
+    "kept": "Single-player or local multiplayer where supported by the release.",
+    "lost": "Publisher-operated online services for this release.",
+    "limit": "The alpha edition had a separate shutdown. Community servers are outside this notice.",
+    "publisher": "Epic Games",
+    "url": "https://www.epicgames.com/site/news/epic-is-turning-off-online-services-and-servers-for-some-older-games"
+  },
+  {
+    "id": "unreal-tournament-3",
+    "name": "Unreal Tournament 3",
+    "platform": "Named release",
+    "date": "2023-01-24",
+    "status": "Offline play",
+    "kept": "Single-player or local multiplayer where supported by the release.",
+    "lost": "Publisher-operated online services for this release.",
+    "limit": "The alpha edition had a separate shutdown. Community servers are outside this notice.",
+    "publisher": "Epic Games",
+    "url": "https://www.epicgames.com/site/news/epic-is-turning-off-online-services-and-servers-for-some-older-games"
+  },
+  {
+    "id": "unreal-tournament-game-of-the-year-edition",
+    "name": "Unreal Tournament: Game of the Year Edition",
+    "platform": "Named release",
+    "date": "2023-01-24",
+    "status": "Offline play",
+    "kept": "Single-player or local multiplayer where supported by the release.",
+    "lost": "Publisher-operated online services for this release.",
+    "limit": "The alpha edition had a separate shutdown. Community servers are outside this notice.",
+    "publisher": "Epic Games",
+    "url": "https://www.epicgames.com/site/news/epic-is-turning-off-online-services-and-servers-for-some-older-games"
   },
   {
     "id": "wii-u-online-services-wii-u",

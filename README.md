@@ -6,13 +6,18 @@ Check which game features changed when online services retired, by title and pla
 
 <!-- coolcode:guide -->
 Compare Forza Horizon 4 and Anthem. The former’s delisting notice preserved play for owners. The latter required an online connection even for solo sessions. Search LAN for legacy local multiplayer examples.
+Try UT 2004 vs Alpha to see why an edition matters. Epic allowed offline play for one edition and retired the other entirely. Copy the comparison link to reopen both records.
 <!-- /coolcode:guide -->
 
 ## Data and methods
 
 Selected service changes by platform, feature and date from official game publisher notices. This is a fixed edition. Source pages can change independently.
 
-[games.json](web/data/games.json) has one record per notice scope and edition, including two system-wide Nintendo entries. Each row identifies publisher, URL, effective date or month, retained functionality, lost feature and limitations. Read the linked notice before buying a used copy. The classifications summarize the change on the date stated. No live service availability is inferred. Add a verified edition with a unique stable id and use the finest date precision the publisher supports. The filters derive their options from the data.
+[games.json](web/data/games.json) has one record per notice scope and edition, including two system-wide Nintendo entries and the individual titles in the Epic Games retirement notice. Each row identifies publisher, URL, effective date or month, retained functionality, lost feature and limitations. Read the linked notice before buying a used copy. The classifications summarize the change on the date stated. No live service availability is inferred. Add a verified edition with a unique stable id and use the finest date precision the publisher supports. The filters derive their options from the data.
+
+## Using a shared link
+
+Copy link to selection preserves the public record without search text. The standard CoolCode header provides site search, aggregate visit counts by tool ID and the report form. No search text or account information is required. This edition has no scheduled downloads. Updates follow editorial review.
 
 ## Expand or customize
 
